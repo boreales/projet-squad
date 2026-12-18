@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Tableau de bord{% endblock %}
+
+{% block body %}
+    <h1>Tableau de bord</h1>
+    <p>Aucune partie pour le moment.</p>
+    <a href="{{ path('app_game_new') }}">Ajouter une partie</a>
+
+    {# Lien d'exemple, en attendant les vraies parties en base #}
+    <p><a href="{{ path('app_game_edit', {id: 1}) }}">Modifier la partie n°1</a></p>
+{% endblock %}

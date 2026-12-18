@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block body %}
+    <h1>Bienvenue</h1>
+    <p>Suivez vos parties et vos scores au même endroit.</p>
+    <a href="{{ path('app_dashboard') }}">Accéder au tableau de bord</a>
+{% endblock %}
